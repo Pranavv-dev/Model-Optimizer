@@ -304,6 +304,10 @@ def test_glm(command):
     command.run()
 
 
+def test_glm_5_3_flash(command):
+    command.run()
+
+
 def test_minimax(command):
     command.run()
 
