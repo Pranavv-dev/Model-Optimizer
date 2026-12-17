@@ -81,7 +81,15 @@ quantization
 
 
 
+   modelopt.torch.quantization.prq
+
+
+
    modelopt.torch.quantization.qtensor
+
+
+
+   modelopt.torch.quantization.repair
 
 
 
